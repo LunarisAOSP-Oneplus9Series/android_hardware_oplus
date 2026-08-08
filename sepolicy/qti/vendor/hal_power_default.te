@@ -11,3 +11,5 @@ hal_client_domain(hal_power_default, hal_thermal)
 
 allow hal_power_default vendor_sysfs_msm_perf:dir { search read open getattr };
 allow hal_power_default vendor_sysfs_msm_perf:file { read open getattr write };
+
+hal_client_domain(hal_power_default, hal_thermal)

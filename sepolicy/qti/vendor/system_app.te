@@ -35,6 +35,10 @@ allow system_app sysfs_io_sched:file r_file_perms;
 
 # cgroup access
 allow system_app cgroup:dir search;
+allow system_app hal_audio_default:binder call;
+allow system_app hal_bootctl_default:binder call;
+allow system_app hal_nfc_default:binder call;
+allow system_app hal_sensors_default:binder call;
 
 set_prop(system_app, exported_system_prop)
 
@@ -75,3 +79,4 @@ allow system_app vendor_hal_usb_qti:binder call;
 hal_client_domain(system_app, hal_health)
 hal_client_domain(system_app, hal_memtrack)
 hal_client_domain(system_app, hal_power)
+r_dir_file(system_app, vendor_sysfs_usb_supply)
