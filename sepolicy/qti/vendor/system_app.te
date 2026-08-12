@@ -80,3 +80,8 @@ hal_client_domain(system_app, hal_health)
 hal_client_domain(system_app, hal_memtrack)
 hal_client_domain(system_app, hal_power)
 r_dir_file(system_app, vendor_sysfs_usb_supply)
+
+allow system_app hal_wifi_supplicant_default:binder call;
+allow system_app hal_wifi_default:binder call;
+allow system_app hal_vibrator_default:binder call;
+allow system_app vold:binder call;
