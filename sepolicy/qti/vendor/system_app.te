@@ -93,3 +93,5 @@ allow system_app sysfs_vibrator:file rw_file_perms;
 
 allow system_app vendor_sysfs_oplus_chg_params:dir r_dir_perms;
 allow system_app vendor_sysfs_oplus_chg_params:file rw_file_perms;
+
+typeattribute system_app hal_graphics_composer_client;
